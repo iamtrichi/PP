@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Privacy Policy — Car Services Reminder</title>
+  <title>Privacy Policy — Car Service Reminder</title>
   <style>
     body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial;margin:24px;color:#222}
     h1,h2{color:#0b3a66}
@@ -14,11 +14,11 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p class="muted">Effective date: May 28, 2026</p>
+  <p class="muted">Effective date: December 13, 2026</p>
 
   <div class="section">
     <h2>Introduction</h2>
-    <p>Car Services Reminder ("the App") is a simple mobile application that helps you track vehicle maintenance and service intervals. This Privacy Policy explains what information the App accesses, how that information is used, and your choices.</p>
+    <p>Car Service Reminder ("the App") is a mobile application that helps you track vehicle maintenance and service intervals. It also includes an optional automatic mileage feature that can record driving distance using Bluetooth and location. This Privacy Policy explains what information the App accesses, how that information is used, and your choices.</p>
   </div>
 
   <div class="section">
@@ -29,8 +29,21 @@
   <div class="section">
     <h2>Data Collected and Stored</h2>
     <ul>
-      <li><strong>Local data:</strong> All user data (vehicles, service intervals, service records, and app settings) is stored locally on your device using the browser/localStorage mechanism. The App does not send or store this data on any server by default.</li>
-      <li><strong>Device permissions:</strong> The App may request permission to send notifications to remind you about services. Notification permission is handled by your device and can be revoked in system settings.</li>
+      <li><strong>Local data:</strong> All user data (vehicles, service intervals, service records, fuel records, documents, trips, Bluetooth device links, last parked location, and app settings) is stored locally on your device using localStorage. The App does not send or store this data on any server.</li>
+      <li><strong>Device permissions:</strong> The App may request notification permission for service and mileage reminders, and, only if you enable automatic mileage, Bluetooth and location permissions (including background location). All permissions are handled by your device and can be revoked in system settings at any time.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Location and Bluetooth (Automatic Mileage Tracking)</h2>
+    <p>Automatic mileage tracking is optional and turned off by default. You can enable it in Settings or when you link a car to a vehicle.</p>
+    <ul>
+      <li><strong>What is used:</strong> With your permission, the App detects when your phone connects to the Bluetooth device you linked to a vehicle. It uses this connection only as a trigger and does not read your contacts, media, or messages.</li>
+      <li><strong>Trip recording:</strong> While connected, a location foreground service uses GPS to calculate the distance driven. When the car disconnects, the App saves the trip distance, start and end times, and the last GPS position (used to show where you parked). A persistent notification is shown while a trip is being recorded.</li>
+      <li><strong>Only during a trip:</strong> Tracking runs only between connecting and disconnecting from the linked car. The App does not access your location at other times, and the service stops when you disconnect or turn the feature off.</li>
+      <li><strong>On-device only:</strong> Trip data and parking coordinates are stored locally on your device. They are not uploaded to our servers, sold, or shared with third parties. The device's built-in geocoding service is used to turn coordinates into a readable address.</li>
+      <li><strong>You are in control:</strong> Mileage is added to a vehicle only after you review and verify a trip. You can delete any trip at any time, and when deleting a verified trip you can choose whether to also subtract its distance from the odometer.</li>
+      <li><strong>Withdrawing access:</strong> Turn off automatic mileage in Settings, or revoke Bluetooth or location permissions in Android settings. Either action stops all trip recording.</li>
     </ul>
   </div>
 
@@ -38,6 +51,7 @@
     <h2>Third‑Party Services</h2>
     <p>The App displays ads using Google AdMob. AdMob and other advertising partners may collect non-identifying information for ad serving and personalization according to their own privacy policies. The App itself does not collect analytics data.</p>
     <p>Links to third‑party services and ads may transfer the minimal technical information needed to serve or display ads (for example, device type, operating system). For details on how AdMob handles data, please review Google's privacy documentation: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+    <p>When automatic mileage is enabled, the App uses Android location services (Google Play services Fused Location Provider) and the device's geocoding service to obtain and interpret location. These services are provided by Google and are governed by Google's privacy policy.</p>
   </div>
 
   <div class="section">
@@ -45,6 +59,7 @@
     <ul>
       <li>All user data stored in localStorage is used solely to provide the App’s functionality (show vehicles, calculate upcoming services, schedule reminders).</li>
       <li>We do not use your personal data for marketing, we do not send marketing emails, and the App does not require account creation or sign‑in.</li>
+      <li>Trip and location data, when automatic mileage is enabled, is used only to calculate driving distance, keep the odometer current after you verify a trip, and show your last parked location. It is not used for marketing.</li>
     </ul>
   </div>
 
@@ -54,14 +69,15 @@
     <ol>
       <li>Use any built-in "Clear data" or "Reset" option in the App (if present).</li>
       <li>Uninstall the App from your device (this typically removes app storage).</li>
-      <li>On Android, go to Settings → Apps → Car Services Reminder → Storage → Clear data.</li>
+      <li>On Android, go to Settings → Apps → Car Service Reminder → Storage → Clear data.</li>
     </ol>
     <p>If you would like us to provide guidance or a removal tool, contact <a href="mailto:oussema.trichi.96@gmail.com">oussema.trichi.96@gmail.com</a>.</p>
+    <p>Deleting a vehicle also deletes its trips, fuel records, documents and service records. You can delete individual trips in the App at any time.</p>
   </div>
 
   <div class="section">
     <h2>GDPR / CCPA</h2>
-    <p>The App does not collect, transmit, or share personal data with any third parties. All user data (vehicles, service intervals, service records, and app settings) is stored only on your device using localStorage and is not uploaded to any server by the App.</p>
+    <p>We do not collect or transmit your vehicle, trip, or location data to our servers. That data stays on your device. When automatic mileage is enabled, location is processed on your device only for trip distance and parking, based on your consent; you can withdraw consent at any time by turning the feature off or revoking the permission. Advertising is served by Google AdMob as described above.</p>
     <p>If you are located in the European Economic Area (EEA) or California and wish to exercise rights such as access, correction, deletion, or data portability, please contact us at <a href="mailto:oussema.trichi.96@gmail.com">oussema.trichi.96@gmail.com</a>. Because data is stored locally on your device, the fastest way to delete your data is to remove it from the device following the local deletion steps above; we will assist with legitimate requests where possible.</p>
   </div>
 
@@ -81,7 +97,7 @@
   </div>
 
   <footer class="muted">
-    <p>App: Car Services Reminder</p>
+    <p>App: Car Service Reminder</p>
     <p>Contact: <a href="mailto:oussema.trichi.96@gmail.com">oussema.trichi.96@gmail.com</a></p>
   </footer>
 </body>
