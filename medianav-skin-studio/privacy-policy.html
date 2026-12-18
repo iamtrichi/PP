@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy for the MediaNav Skin Studio app (Android and Windows).">
+  <link rel="canonical" href="https://iamtrichi.github.io/PP/medianav-skin-studio/privacy-policy.html">
+  <title>Privacy Policy — MediaNav Skin Studio</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 24px;
+      color: #333;
+    }
+    h1 { font-size: 1.6rem; border-bottom: 2px solid #eee; padding-bottom: 12px; }
+    h2 { font-size: 1.25rem; margin-top: 32px; }
+    p { margin: 12px 0; }
+    ul { padding-left: 24px; }
+    li { margin: 6px 0; }
+    a { color: #0066cc; }
+    .last-updated { color: #888; font-size: 0.9rem; margin-bottom: 24px; }
+    .note { background: #f6f8fa; border-left: 4px solid #0066cc; padding: 12px 16px; margin: 16px 0; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy — MediaNav Skin Studio</h1>
+  <p class="last-updated">Last updated: 18 December 2026</p>
+
+  <h2>1. Overview</h2>
+  <p>
+    MediaNav Skin Studio ("we", "our", or "the app") is a local skin editor for MediaNav /
+    MediaNav Evolution car head units. It is distributed as an Android application (package
+    <code>com.medianav.skinstudio</code>) and as a Windows desktop application. The skin
+    assets, bundled templates and the built-in base skin are packaged with the app, so editing
+    and exporting work without uploading anything. Network access is used only for
+    advertising and ad consent on Android, and for the optional "support the developer"
+    feature (Mellowtel) on Windows, as described in this policy.
+  </p>
+  <p>
+    This privacy policy explains what data is (and is not) collected when you use
+    MediaNav Skin Studio, and how that data is handled.
+  </p>
+  <div class="note">
+    MediaNav Skin Studio is an unofficial, independent tool. It is not affiliated with,
+    endorsed by, or sponsored by Renault, Dacia, or the makers of MediaNav or EvoTech.
+    All product names, trademarks, logos, and related assets are the property of their
+    respective owners.
+  </div>
+
+  <h2>2. Files You Open or Export Stay on Your Device</h2>
+  <p>
+    Skin files, legacy skin folders, <code>.zip</code>/<code>.tar</code> archives,
+    <code>.lgu</code> packages, and exported images are processed <strong>entirely on your
+    device</strong>. The app does not upload them to any server and has no server component.
+  </p>
+  <ul>
+    <li>
+      On Android, skin folders and files are opened through the system file and folder
+      pickers. Access is limited to the item you select, is not copied off the device,
+      and can be revoked at any time from the system settings.
+    </li>
+    <li>
+      Original encrypted <code>ULC2</code> <code>.lgu</code> packages are decrypted and
+      unpacked locally, inside the app itself.
+    </li>
+    <li>
+      Exports (<code>.lgu</code> or USB <code>.zip</code>) are written to a temporary app
+      cache folder and then handed to the system share/save sheet so you can store them
+      where you choose. Nothing is transmitted anywhere else.
+    </li>
+    <li>
+      Your edits live in memory only. They are not saved anywhere unless you export them,
+      and they are discarded when you close the app.
+    </li>
+  </ul>
+
+  <h2>3. Data Stored on Your Device Only</h2>
+  <p>
+    The app stores a small amount of preference data <strong>locally on your device
+    only</strong>. We do not sync, upload, or share this data with any server. Data is
+    persisted using the platform's native storage (Capacitor Preferences on Android) and
+    remains under your control:
+  </p>
+  <ul>
+    <li>Your ad-consent choice on Android (personalized or non-personalized)</li>
+    <li>A short local history used to limit how often interstitial ads are shown</li>
+    <li>On Windows, your Mellowtel opt-in choice, stored locally by the Mellowtel SDK</li>
+  </ul>
+  <p>
+    The app has no account system and does not store a browsing, editing, or export
+    history. Local data remains on your device until you clear the app's storage or
+    uninstall the app.
+  </p>
+
+  <h2>4. Data We Do NOT Collect</h2>
+  <p>We do not collect, store, or process any of the following ourselves:</p>
+  <ul>
+    <li>Personal identifiers such as your name, email address, phone number, or postal address</li>
+    <li>Account credentials — the app has no sign-up or login</li>
+    <li>Precise location data (GPS)</li>
+    <li>Contacts, photos, camera, or microphone</li>
+    <li>Your skin files, edits, or exports — these never leave your device</li>
+    <li>Payment or financial information</li>
+  </ul>
+  <p>
+    The app does not include third-party analytics or crash-reporting SDKs. Advertising-related
+    data processed by Google AdMob (Android) and the optional Mellowtel bandwidth-sharing
+    feature (Windows) are described in sections 6 and 7 below.
+  </p>
+
+  <h2>5. Permissions</h2>
+  <p>
+    The Android app requests the <strong>INTERNET</strong> permission for ad requests and
+    ad-consent handling. The Google Mobile Ads SDK also declares the Advertising ID
+    permission and Android Privacy Sandbox ad-services permissions, along with components
+    used to deliver and measure ads.
+  </p>
+  <p>
+    The app does not hold a general storage permission: skin folders and files are accessed
+    only through the system picker, for the item you explicitly select. It does not request
+    location, camera, microphone, contacts, phone, SMS, or notification permissions.
+  </p>
+  <p>
+    The Windows desktop app runs with normal user-level access and only opens the files and
+    folders you pick in its dialogs. It does not require administrator rights or install
+    services or drivers.
+  </p>
+
+  <h2>6. Advertising and Consent (Google AdMob — Android)</h2>
+  <p>
+    The Android app displays banner and interstitial ads through
+    <a href="https://admob.google.com/" target="_blank" rel="noopener">Google AdMob</a>.
+    Interstitial ads are frequency-capped so they are shown only a limited number of times.
+    Google and its advertising partners may collect and process limited information in
+    connection with ad delivery, including:
+  </p>
+  <ul>
+    <li>Advertising ID and similar device or app identifiers</li>
+    <li>IP address and approximate location derived from it</li>
+    <li>Device and app information such as model, operating-system version, app version, and language</li>
+    <li>Ad interactions such as impressions, clicks, and view duration</li>
+    <li>Diagnostic information related to ad delivery and fraud prevention</li>
+  </ul>
+  <p>
+    This information is used to deliver and measure ads, prevent fraud and abuse, and comply
+    with applicable law. Where required, personalized advertising is based on your consent.
+  </p>
+  <p>
+    On first launch, and where required by law, Google's User Messaging Platform (UMP) may
+    present a consent form. If you decline personalized ads, ad requests are made in
+    non-personalized mode. Non-personalized ads may still be shown and may use limited data
+    for ad delivery, frequency capping, fraud prevention, and aggregate reporting.
+  </p>
+  <p>
+    You can review or change your choice at any time using the <strong>Privacy</strong>
+    button in the app. You can also reset or limit your Advertising ID in your Android device
+    settings. Withdrawing consent does not affect processing that occurred before you
+    withdrew it.
+  </p>
+  <p>
+    Google may process ad-related data in countries other than your own, using the safeguards
+    described in its privacy policy. See
+    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>
+    and
+    <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google's advertising policies</a>.
+  </p>
+
+  <h2>7. Supporting the Developer (Mellowtel — Windows Desktop)</h2>
+  <p>
+    The Windows desktop build includes
+    <a href="https://www.mellowtel.com/" target="_blank" rel="noopener">Mellowtel</a>, a
+    consensual, opt-in monetization engine. It is <strong>off by default</strong> — nothing
+    runs until you explicitly opt in.
+  </p>
+  <ul>
+    <li>
+      If you opt in, a fraction of your unused internet bandwidth may be used by Mellowtel
+      partners to retrieve publicly available web data, and the developer is compensated.
+    </li>
+    <li>
+      Consent is requested with a native dialog on first launch, and can be given, reviewed,
+      or withdrawn at any time from the app's Support menu or the Privacy button.
+    </li>
+    <li>
+      Mellowtel operates only on stable, high-bandwidth connections and keeps its background
+      work in isolated windows that cannot see your app data, files, or browsing sessions.
+      Your opt-in choice is stored locally on your machine, and Mellowtel does not sell your
+      personal data.
+    </li>
+  </ul>
+  <p>
+    See Mellowtel's
+    <a href="https://www.mellowtel.com/privacy-policy" target="_blank" rel="noopener">privacy policy</a>
+    and
+    <a href="https://www.mellowtel.com/terms-and-conditions" target="_blank" rel="noopener">terms and conditions</a>
+    for details. The desktop build does not show banner ads; a legacy ad-banner slot exists
+    in the interface but remains disabled unless an external ad network is explicitly
+    configured at packaging time. If a packaged build ever ships with such a banner, this
+    policy will be updated accordingly.
+  </p>
+
+  <h2>8. Third-Party Services</h2>
+  <p>The app relies on the following third-party libraries and platforms:</p>
+  <ul>
+    <li><a href="https://capacitorjs.com/" target="_blank" rel="noopener">Capacitor</a> — native runtime for the Android app; no data collected by us</li>
+    <li><a href="https://www.electronjs.org/" target="_blank" rel="noopener">Electron</a> — desktop shell for the Windows app; no data collected by us</li>
+    <li>Google AdMob and Google's User Messaging Platform (Android) — see section 6 above</li>
+    <li>Mellowtel (Windows desktop) — see section 7 above</li>
+  </ul>
+  <p>
+    The app may open external links, such as a support or download website. Those websites
+    are governed by their own privacy policies.
+  </p>
+
+  <h2>9. Data Sharing and Sale</h2>
+  <p>
+    We do not sell, rent, or trade personal information. We do not maintain a server-side
+    database of app users. Advertising-related data is processed by Google under Google's
+    own privacy terms, and bandwidth sharing happens through Mellowtel only with your
+    explicit consent, as described above.
+  </p>
+
+  <h2>10. Children's Privacy</h2>
+  <p>
+    MediaNav Skin Studio is a technical tool for car head-unit customization and is not
+    directed to children under the age of 13. We do not knowingly collect personal
+    information from children. If you believe a child has provided personal information
+    through the app, please contact us so we can take appropriate action.
+  </p>
+
+  <h2>11. Your Rights and Data Deletion</h2>
+  <p>Because your app data is stored locally, you have direct control over it:</p>
+  <ul>
+    <li><strong>Android — delete all app data:</strong> go to your device Settings → Apps → MediaNav Skin Studio → Storage → Clear data.</li>
+    <li><strong>Android — change ad consent:</strong> use the Privacy button inside the app, or your Android Advertising ID controls.</li>
+    <li><strong>Windows — withdraw Mellowtel consent:</strong> use the Support menu or the Privacy button inside the app.</li>
+    <li><strong>Uninstall:</strong> removing the app deletes all locally stored preferences and consent state.</li>
+  </ul>
+  <p>
+    Depending on where you live, you may have rights to access, correct, delete, restrict, or
+    object to the processing of your personal data, or to withdraw consent. You may contact
+    us using the details below. For data processed by Google as an advertising provider or by
+    Mellowtel, please also use their respective privacy controls; we can help direct your
+    request where appropriate. You may also lodge a complaint with your local
+    data-protection authority.
+  </p>
+
+  <h2>12. Security</h2>
+  <p>
+    The app has no backend database, and your preferences, skin files, and exports remain in
+    the app's private storage on your device. Ad requests are handled by Google's SDK using
+    encrypted connections, and Mellowtel's traffic is handled by its own isolated processes.
+    No method of electronic storage or transmission is completely secure, but we take
+    reasonable steps to minimize the data the app handles.
+  </p>
+
+  <h2>13. Changes to This Policy</h2>
+  <p>
+    We may update this privacy policy from time to time. Any changes will be posted on this
+    page with an updated "Last updated" date. Continued use of the app after changes
+    constitutes acceptance of the revised policy.
+  </p>
+
+  <h2>14. Contact Us</h2>
+  <p>
+    If you have questions, concerns, or requests regarding this privacy policy or your data,
+    please contact:
+  </p>
+  <p>
+    <strong>Email:</strong> <a href="mailto:oussema.trichi.96@gmail.com">oussema.trichi.96@gmail.com</a>
+  </p>
+</body>
+</html>
